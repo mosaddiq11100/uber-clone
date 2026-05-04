@@ -1,0 +1,677 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: white;
+    color: black ;
+    font-family:sans-serif;
+}
+.logo{
+    
+    margin-left: 14px;
+    margin-right: 20px;
+    font-size: 30px;
+    font-family:'Courier New', Courier, monospace;
+    color:white; 
+    margin: auto;
+}
+
+.logo:hover{
+    cursor: pointer;
+}
+
+
+
+
+
+.navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    align-items: centre;
+    justify-content: space-between;
+    padding: 0px 64px;
+    background-color: black;
+    height: 65px;
+}
+
+.nav_items {
+    display: flex;
+    margin-left: 20px;
+    gap: 0px;
+   
+
+    
+}
+
+
+
+
+.navbar_items{
+    
+    display: flex;
+    align-items: center;
+    flex-grow: 1; /* Allows this container to fill the available space */
+    
+
+}
+
+.navbar_items div:last-child {
+    margin-left: auto; /* Pushes the login/signup buttons to the edge */
+    display: flex;
+    gap: 10px;
+}
+
+
+#nav_button{
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    padding: 10px 20px;
+    border: none;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+
+#login{
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    padding: 10px 20px;
+    border: none;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+#signup{
+     border-radius: 20px;
+    padding: 10px 20px;
+    color: black;
+    background-color: white;
+    border: none;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+#help{
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    padding: 10px 20px;
+    border: none;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+
+#help:hover {
+   
+    background-color: rgb(91, 89, 89);
+    color: white;
+    cursor: pointer;
+}
+
+#nav_button:hover {
+   
+    background-color: rgb(91, 89, 89);
+    color: white;
+    cursor: pointer;
+}
+
+
+
+#login:hover {
+   
+    background-color: rgb(91, 89, 89);
+    color: white;
+    cursor: pointer;
+}
+
+#signup:hover {
+    cursor: pointer;
+}
+/* main--------------------- */
+
+/* ------------------ride options---- */
+.ride_options{
+    width:100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 64px;
+}
+
+#ride_rideoption{
+    color: black;
+    background-color: white;
+    padding: 10px 0px;
+    border-radius: 100%;
+    font-size: 25px;
+    border: none;
+}
+
+#ride_rideoption:hover{
+    cursor: pointer;
+    background-color: rgb(232, 227, 227);
+
+}
+
+
+
+
+#ride_more_ride_option{
+    color: grey;
+    background-color: white;
+    font-size: 15px;
+    margin-right: 20px;
+    border: none;
+    padding: 15px 2px;
+}
+
+#ride_more_ride_option:hover{
+    cursor: pointer;
+    color: rgb(72, 72, 72);
+}
+
+/* sections main----------------- */
+
+.container_page{
+    background-color: white;
+    padding: 32px 64px 32px 64px;
+}
+
+.booking_page{
+    background-color: white;
+    height: 568.33px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.bookingpage_img img{
+    height: 568.33px;
+    width: 568.33px;
+    border-radius: 16px;
+}
+
+
+/* ----------booking page------- */
+.filling_page{
+    display: flex;
+    flex-direction: column;
+}
+
+.location_bar{
+    width: 437.6px;
+    height: 24px;
+    display: flex;
+    flex-direction: row;
+    gap: 14px;
+}
+
+.location_bar i{
+    margin-top: auto;
+    height: 14px;
+    width: 14px;
+
+}
+
+
+
+.exactcity{
+    font-size: 16px;
+    margin-top: auto;
+    
+    
+}
+
+.change_city{
+    border: none;
+    background-color: white;
+    text-decoration:underline ;
+    font-size:16px ;
+}
+
+.ride_offer{
+    height:224px ;
+    width: 437.6px;
+    margin-top: 20px;
+}
+
+.ride_offer h1{
+    font-size: 50px;
+}
+
+.offer{
+    display: flex;
+    gap: 10px;
+    padding: 8px 0px;
+    margin-top: 30px;
+}
+
+.formforlocation{
+    background-color: white;
+    width: 437.6px;
+    height: 280px;
+}
+
+.pickupnowbuttondiv{
+    height: 48px;
+    width: 400px;
+}
+
+.pickup_now{
+    height: 48px;
+    width: 174.02px;
+    background-color: #F0F0F0;
+    padding: 14px 16px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    
+}
+
+.pickuplabelbigdiv{
+    height: 50px;
+    width: 400px;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    margin-top: 40px;
+    background-color:rgb(234, 234, 234);
+    border-radius: 10px;
+    
+}
+
+
+
+
+.pickuplocation_button input{
+    background-color:rgb(234, 234, 234);
+    border: none;
+    font-size: 18px;
+
+}
+
+input:focus {
+  outline: none;
+  border: none; /* optional */
+}
+
+
+
+.dropofflabelbigdiv{
+    height: 50px;
+    width: 400px;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    margin-top: 25px;
+    background-color:rgb(234, 234, 234);;
+    border-radius: 10px;
+    border: 2px solid transparent;
+    
+}
+
+
+.dropofflocation_button input{
+    background-color:rgb(234, 234, 234);
+    border: none;
+    font-size: 18px;
+    width: 100%;
+
+}
+
+.submit_seeprices{
+    display: flex;
+    
+    height: 60px;
+    width: 437.6px;
+}
+
+a{
+    cursor: pointer;
+}
+
+button:hover{
+    cursor: pointer;
+
+}
+
+
+.submit_seeprices a{
+    margin-top:12px ;
+    padding: 14px 25px;
+    background-color: black;
+    border-radius: 10px;
+    color: white;
+}
+
+
+
+/* featuresssss-------------- */
+.feature_bigcontainer{
+    padding: 0px 64px;
+    height: 500px;
+    
+}
+
+
+.feature_bigcontainer h2{
+    font-size: 36px;
+    margin-bottom: 29.88px;
+    color: black;
+    width: 1136.367px;
+    height: 44px;
+}
+
+.cardblock{
+    background-color:white;
+    height: 300px;
+    width: 100%;
+    display: grid;
+    /* This creates 3 equal columns that wrap to a new line automatically */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px; /* Space between cards */
+   
+    
+   
+    
+}
+.cards{
+    background-color:rgb(225, 220, 220);
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    padding: 16px;
+}
+
+.card_info{
+    height: 100%;
+    width: 206.89px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.cards_title{
+    margin-bottom: 30px;
+    font-weight: 600;
+    font-size: 18px;
+
+}
+.cards_img{
+    
+    width: 128px;
+    height: 128px;
+
+}
+
+.cards_img img{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    
+}
+
+.cards h3{
+    font-size: 16px;
+}
+
+.details_button button{
+    background-color: white;
+    border-radius: 14px;
+    margin-top: 13px;
+    padding: 6px 16px;
+    border: none;
+    font-weight: 550;
+}
+
+
+
+
+/* --------------------------container info */
+
+.container_information{
+    padding: 64px;
+}
+
+.information p{
+    font-size: 15px;
+    margin: 15px;
+}
+
+
+/* uber one---------------------- */
+
+.uberone_container{
+    padding: 64px;
+    height: 494.89px;
+    background-color: black;
+    color: white;
+
+}
+.uber_one{
+    display: flex;
+    justify-content: space-between;
+}
+
+.uber1_info{
+    background-color: black;
+    width: 452.6px;
+    height: 196px;
+    margin: auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+}
+
+.uber1_info h2{
+    color: #ffffff;
+    font-size: 36px;
+    width: 452.6px;
+    height: 44px;
+}
+
+.uber1_info p{
+    color: #ffffff;
+    font-size: 16px;
+     width: 452.6px;
+     height: 48px;
+
+}
+
+.tryitnow{
+    height: 60px;
+    width: 452.6px;
+}
+
+.tryitnow a{
+    font-size: 16px;
+    text-decoration: none;
+    color: black;
+    background-color: #ffffff;
+    margin-top: 12px;
+    padding: 14px 25px;
+    border-radius: 10px;
+}
+
+
+.uber1_img{
+    background-color: black;
+    height: 366.89px;
+    width: 550.33px;
+}
+
+.uber1_img img{
+    height: 100%;
+    width: 100%;
+}
+
+/* qquestion container------------- */
+
+.question_container{
+    padding: 64px;
+}
+
+.questions h2{
+    font-size: 36px;
+    height: 44px;
+    color: #333333;
+    width: 745px;
+
+}
+
+.fullquestion{
+    padding: 16px 20px;
+    font-size: 16px;
+    font-weight: 400px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid #333333;
+}
+
+.fullquestion:hover{
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* footer */
+
+.footer{
+    background-color: black;
+    padding: 0px 64px;
+}
+
+.footerheading{
+    background-color: black;
+    height: 112px;
+    display: flex;
+    padding-bottom: 20px;
+}
+
+.footerheading p{
+    color: white;
+    font-size: 24px;
+    margin-top: auto;
+}
+
+.footerhelp p{
+    color: white;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.footerhelp{
+    background-color:black;
+    height: 67.33px;
+    font-size: 24px;
+}
+
+.footerheading:hover{
+    cursor: pointer;
+}
+
+.footerhelp:hover{
+    cursor: pointer;
+}
+
+
+.footerboxes{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+   
+}
+
+.footer_column{
+    height: 296px;
+    width: 257.17px;
+    display: flex;
+    flex-direction: column;
+    
+}
+.footer_column li{
+   
+    height: 44px;
+
+}
+.footer_column ul{
+    list-style: none; 
+    padding: 0;      
+    margin: 0;   
+}    
+
+.footer_column li:hover{
+    cursor: pointer;
+    opacity: 60%;
+}
+
+
+.footer_column li a{
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.footerrcolntitle{
+    height: 44px;
+}
+.icons{
+    display: flex;
+   
+}
+.icons i{
+    color: white;
+    padding: 20px;
+    gap: 20px;
+}
+.icons i:hover{
+    color: white;
+    background-color: lightgray;
+    opacity: 60%;
+    gap: 20px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.lastline{
+    color: grey;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+}
+
+.lastlinefooteroption{
+    display: flex;
+    gap: 20px;
+
+}
+
+
+
+
